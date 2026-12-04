@@ -36,3 +36,7 @@ This specification is released into the public domain under
 [**CC0 1.0**](LICENSE). Implement it, adapt it, or extend it without permission
 or attribution. Other implementations, for other distributions and languages,
 are explicitly encouraged.
+
+---
+
+To cite this specification: Rotariu, V. (2026). *LACS: Linux Agent Control Standard* [Specification]. <https://github.com/lacs-project/specification>
